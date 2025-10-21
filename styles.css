@@ -1,0 +1,276 @@
+body {
+    font-family: 'Pixelify Sans', sans-serif;
+    margin: 0;
+    color: #333;
+    background-color: #f9fcff;
+}
+
+.header {
+    margin: 50px 60px 0 60px;
+}
+.logo h1 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2.9rem;
+    color: #7b8ea8;
+}
+.logo span {
+    color: #3282f1;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.navbar-container{
+    margin: 56px 0 56px;
+}
+.nav-item {
+    font-family: 'Raleway', sans-serif;
+    font-weight: bold;
+    font-size: 1.4rem;
+    color: #3282f1;
+    padding: 1px 14px;
+    border: none;
+    background-color: transparent;
+    border-left: 3px solid #3282f1;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+.nav-item:hover {
+    color: #3282f1;
+}
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    border-left: 3px solid #3282f1;
+    padding: 0 10px;
+}
+
+.navbar a:last-child{
+    border-right: 3px solid #3282f1;
+}
+.navbar .active {
+    color: #3282f1;
+}
+.nav-item.active {
+    background-color: #3282f1;
+    color: white;
+  
+}
+.welcome {
+    background-color: #fff;
+    padding: 40px 60px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.welcome h2 {
+    font-size: 1.6rem;
+    color: #7b8ea8;
+    text-transform: uppercase;
+    border-left: 3px solid #3282f1;
+    padding-left: 10px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+.welcome span{
+    color: #5b5b5b;
+}
+.welcome-content {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+}
+.welcome-content .team-photo {
+    width: 350px;
+    height: 150px;
+    margin-bottom: 0;
+}
+.text-block {
+    display: flex;
+    gap: 25px;
+}
+
+.text-block h3 {
+     font-family: 'Pixelify Sans', sans-serif;
+    font-size: 1.2rem;
+    color: #000;
+    margin: 0;
+}
+.description-block{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+}
+.description-block h3 {
+    margin: 0;
+    padding: 0;
+}
+.description-block p {
+    margin-top: 0;
+    padding-top: 0;
+}
+.text-block p {
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 1rem;
+    color: #4b5563;
+    line-height: 1.5;
+    width: 400px;
+}
+
+
+.ul-block ul {
+    font-family: 'Pixelify Sans', sans-serif;
+    list-style: none;
+    padding-left: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 5px 30px;
+}
+
+.ul-block li {
+    font-size: 1.1rem;
+    color: #4b5563;
+   
+    position: relative;
+    padding-left: 25px;
+}
+
+.ul-block li::before {
+    content: "→";
+    color: #3282f1;
+    position: absolute;
+    left: 0;
+}
+
+.offer {
+    background-color: #d3e1fb;
+    padding: 40px 60px;
+     margin: 0; 
+    font-family: 'Pixelify Sans', sans-serif;
+}
+.offer h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    color: #7b8ea8;
+    border-left: 3px solid #f25922;
+    padding-left: 10px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.offer span{
+    color: #5b5b5b;
+}
+
+.cards {
+    display: flex;
+    justify-content: start;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.card {
+    width: 240px;
+    padding: 10px;
+    text-align: left;
+   font-family: 'Pixelify Sans', sans-serif;
+    font-size: 1.2rem;
+    color: #4b5563;
+}
+.card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-family: 'Pixelify Sans', sans-serif;
+    color: #3282f1;
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+}
+
+.card p {
+    font-size: 0.8rem;
+    color: #4b5563;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+.card a {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #3282f1;
+    text-decoration: none;
+}
+
+
+footer {
+    font-family: 'Pixelify Sans', sans-serif;
+    font-size: 0.75rem;
+    color: #7b8ea8;
+    background-color: #becff8;
+    margin: 0;
+    padding: 20px 0;
+}
+footer a {
+    margin-top: 0;
+    color: #3282f1;
+    text-decoration: none;
+    font-size: 0.75rem;
+}
+.footer-content {
+    text-align: left;          
+    margin-left: 60px;         
+    line-height: 1.4;           
+}
+.footer-content p{
+    margin-bottom: 0;
+}
+.ocean {
+    position: fixed;
+    bottom: 0;
+    top: 50px;
+    right: 0;
+    width: 100%;
+    height: 1200px;
+    overflow: hidden;
+}
+.sky {
+    position: absolute;
+    top: 20px;
+    right: 80px;
+    width: 200px;  
+    height: auto;
+    opacity: 0.8;
+}
+.seaweed {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    top: 10px;
+    height: 1300px;
+    z-index: 1;
+}
+.bubbles {
+    position: absolute;
+    bottom: 530px;  
+    right: 20px;
+    width: 250px;
+    height: auto;
+
+    z-index: 2;
+
+}
+.fish {
+    position: absolute;
+    bottom: 450px;
+    right: 40px;
+    height: 110px;
+    z-index: 3;
+}
+
